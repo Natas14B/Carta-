@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Você ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.carta {
+  margin-top: 20px;
+  display: none;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.6;
+  animation: aparecer 0.8s ease-in-out;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Tenho algo para você 💌</h1>
+  <button onclick="mostrarCarta()">Abrir Carta</button>
+
+  <div id="carta" class="carta">
+    <p>
+      Eu não sou uma pessoa que costuma afirmar muitas coisas, mas desta vez eu me arrisco a dizer que, desde que começamos a conversar, os meus dias têm sido diferentes do normal. Eles passaram da mesmice para dias mais agitados, pensativos, esperançosos e, às vezes, até um pouco dramáticos.
+    </p>
+
+    <p>
+      Passei a postar mais estados… e acredita, eu até voltei a cuidar do meu cabelo! Chega a ser engraçado perceber o quanto tu fizeste em tão pouco tempo.
+    </p>
+
+    <p>
+      Agradeço a Deus pelas experiências que vivi e que ainda vivo contigo. Ter alguém que me pergunte como eu dormi, como cheguei, se estou bem, ou que faça pequenos gestos, como me desejar um bom apetite ou pedir que eu ore por ela, é algo muito bom.
+    </p>
+
+    <p>
+      Sou muito grato por tudo o que tens feito na minha vida.
+    </p>
+
+    <h3 style="text-align:center;">Com carinho ❤️</h3>
+  </div>
+</div>
+
+<script>
+function mostrarCarta() {
+  document.getElementById("carta").style.display = "block";
+}
+</script>
+
+</body>
+</html>
